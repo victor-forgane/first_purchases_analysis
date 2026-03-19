@@ -30,10 +30,37 @@ The analysis is organized around two core questions:
 
 ---
 
+## Dataset
+
+The analysis was conducted on a proprietary anonymized dataset that cannot be shared publicly due to its size and confidentiality constraints.
+
+To allow partial reproducibility, a sample of 2,000 rows is available as `purchases_sample.csv` in this repository. The full notebook was developed and validated on the complete dataset.
+
+**Expected schema:**
+
+| Column | Description |
+|---|---|
+| `buyer_id` | Unique buyer identifier |
+| `purchase_date` | Date of the transaction |
+| `product_format` | Format of the purchased product (e.g., course, subscription) |
+| `niche` | Product category/niche |
+| `country` | Buyer's country |
+| `payment_method` | Payment method used |
+| `gmv` | Gross merchandise value of the transaction |
+| `commission_affiliate` | Affiliate commission amount |
+| `commission_cocreator` | Co-creator commission amount |
+| `has_coupon` | Whether a coupon was applied |
+| `has_affiliate` | Whether an affiliate was involved |
+| `has_cocreator` | Whether a co-creator was involved |
+
+> Column names are illustrative — refer to the notebook for the exact schema used in the analysis.
+
+---
+
 ## Repository Structure
 ```
 ├── purchase_data_analysis.ipynb    # Main analytical notebook (fully reproducible)
-├── purchases.csv                   # Anonymized dataset
+├── purchases_sample.csv            # Sample dataset (2,000 rows)
 ├── requirements.txt                # Python dependencies
 ├── README.md                       # Project documentation
 └── retention_gmv_analysis.pdf      # Summary presentation slides
@@ -44,6 +71,7 @@ The analysis is organized around two core questions:
 ## Requirements
 
 - **Python 3.11.9** (recommended)
+- pip
 
 ---
 
@@ -72,7 +100,7 @@ pip install -r requirements.txt
 
 ## How to Run
 
-1. Ensure `purchases.csv` is in the project root.
+1. Ensure `purchases_sample.csv` (or the full dataset) is in the project root.
 2. Open `purchase_data_analysis.ipynb`.
 3. Run all cells sequentially (Kernel → Restart & Run All).
 
