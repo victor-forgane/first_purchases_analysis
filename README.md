@@ -61,9 +61,8 @@ To allow partial reproducibility, a sample of 2,000 rows is available as `purcha
 ```
 ├── purchase_data_analysis.ipynb    # Main analytical notebook (fully reproducible)
 ├── purchases_sample.csv            # Sample dataset (2,000 rows)
-├── requirements.txt                # Python dependencies
 ├── README.md                       # Project documentation
-└── retention_gmv_analysis.pdf      # Summary presentation slides
+└── requirements.txt                # Python dependencies 
 ```
 
 ---
